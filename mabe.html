@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MABĒ Products | Esha Perisetla</title>
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css">
+<style>
+body{background:#fcfaf7;color:#302822}main{width:min(1110px,90%);margin:auto}nav{border-bottom:1px solid #dfd6ce}
+.k{font:650 .76rem/1.6 system-ui;letter-spacing:.13em;text-transform:uppercase;color:#88472f}
+.intro,.pair,.thirds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,60px)}
+.intro{align-items:center;padding:65px 0}.intro h1{font:500 clamp(3rem,5.7vw,5.2rem)/1.02 Georgia,serif;letter-spacing:-.055em;margin:18px 0 24px}
+.intro p{font-size:1.15rem}.jump{background:#422f28;color:white;padding:13px 21px;border-radius:40px;display:inline-block;text-decoration:none;margin-top:8px}
+.preview{padding:8% 7% 0;background:#eadcd0;border-radius:48% 48% 10px 10px;overflow:hidden;aspect-ratio:1.05;display:flex;align-items:start}
+.preview img{width:100%;margin-top:17%;box-shadow:0 10px 38px #49260d33;border-radius:8px}
+section{padding:52px 0;border-top:1px solid #dfd6ce}h2{font:500 clamp(2rem,4vw,3.35rem)/1.07 Georgia,serif;margin:12px 0 23px}
+h3{margin:10px 0}p,figcaption{color:#554b45}figure{margin:0}.pair figure img{width:100%;border:8px solid white;box-shadow:0 4px 18px #40251312;border-radius:6px}
+figcaption{font-size:.96rem;margin-top:16px}aside{padding:22px 26px;background:#f1e8df;border-left:4px solid #975940;margin-top:26px}
+.thirds{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:30px}
+.screen{display:block;width:100%;padding:0;border:none;border-radius:9px;background:white;overflow:hidden;box-shadow:0 6px 22px #29180318;cursor:zoom-in;color:#392a23;font:600 .92rem system-ui;text-align:left}
+.screen span{display:block;padding:13px}.screen img{width:100%;aspect-ratio: .78;object-fit:cover;object-position:top}.screen:hover span{background:#f2e7dc}
+dialog{width:min(96vw,1120px);height:94dvh;padding:0;border:0;border-radius:14px;background:#f6f2ed;overflow:hidden}dialog::backdrop{background:#211c19cb}
+#controls{display:flex;gap:6px;flex-wrap:wrap;align-items:center;justify-content:center;padding:10px}#controls button{font:600 .89rem system-ui;padding:10px;border:1px solid #cbbdb1;border-radius:30px;background:white;cursor:pointer;color:#302822}#controls [aria-pressed=true]{background:#422f28;color:white}
+#scroll{overflow:auto;height:calc(100% - var(--bar,70px));overscroll-behavior:contain}#full{width:100%}
+@media(max-width:760px){.intro,.pair,.thirds{grid-template-columns:1fr}.intro,section{padding:32px 0}.preview{aspect-ratio:1.24}.screen img{aspect-ratio:1.1}#controls button{padding:8px;font-size:.8rem}}
+</style></head><body><a class="skip" href="#main">Skip to content</a>
+<nav><a class="name" href="index.html">Esha Perisetla.</a><a href="index.html#work">← All projects</a></nav>
+<main id="main"><header class="intro"><div><div class="k">MABĒ Products / E-commerce UX · 2026</div><h1>Choosing a carrier without losing your place.</h1>
+<p>The color selector disappeared just when shoppers needed to compare options. That small interaction raised a bigger question for our redesign. How could we keep choices visible from the homepage onward?</p>
+<a href="#screens" class="jump">Compare the three layouts ↓</a></div><div class="preview"><img src="mabe/stage3.jpg" alt="Our homepage concept for MABĒ with a Monarch Carrier collection banner and product grid"></div></header>
+<section class="pair"><div><div class="k">Individual work / Esha Perisetla</div><h3>Heuristic evaluation and accessibility audit</h3><p>I wrote two independent reports. I evaluated the shopping flow against Nielsen’s heuristics and audited the homepage, shop and contact pages against WCAG 2.2 Level AA.</p></div>
+<div><div class="k">Team work / Esha Perisetla and Dheepthi Sundaresan</div><h3>Usability testing, reporting and design</h3><p>We planned and conducted in-person and remote tests, co-authored the usability report and designed the low-fidelity wireframes and high-fidelity prototype together.</p></div></section>
+<section><div class="k">01 / Shopping flow</div><h2>One selection hid every other color.</h2>
+<p>We asked shoppers to choose a carrier for a three-month-old, then find a threading tutorial and contact support. During shopping, selecting Dream Wash Denim removed the entire color menu. We saw shoppers go back or restart to see their options again.</p>
+<div class="pair"><figure><img src="mabe/options.jpg" alt="Blush Dawn product page with two rows of color swatches above Add to cart"><figcaption><strong>Before selection.</strong> Shoppers can compare colors directly on the product page.</figcaption></figure><figure><img src="mabe/variant.jpg" alt="Dream Wash Denim product page with the color selector missing above Add to cart"><figcaption><strong>After selection.</strong> The price and cart controls remain, but the swatches disappear.</figcaption></figure></div>
+<aside><strong>Our recommendation</strong><br>Keep the color selector in place, indicate the selected color and label unavailable options so shoppers can switch without leaving the page.</aside></section>
+<section><div class="k">02 / My independent evaluations</div><h2>Where the interface stopped helping.</h2><div class="pair"><div><h3>Feedback and consistency</h3><p>I rated the disappearing menu a major usability issue. The page showed a new image but removed the control that let shoppers change their minds.</p></div><div><h3>Access beyond the visual layout</h3><p>Using manual checks, Chrome DevTools and WebAIM, I identified keyboard barriers, weak contrast, missing image descriptions and problems with page structure. A visual redesign alone cannot verify that these barriers are resolved.</p></div></div></section>
+<section id="screens"><div class="k">03 / Our homepage redesign</div><h2>From a photo gallery to a shopping path.</h2>
+<p>We kept the photography central and gave shoppers two ways to browse. They could explore a collection or jump straight to a product type. Select any screen to inspect the full layout and switch between stages.</p>
+<div class="thirds">
+<figure><button class="screen"><span>01　Original site ↗</span><img src="mabe/stage1.jpg" alt="Original long homepage led by full-width lifestyle images"></button><figcaption>Large editorial photos carried the brand story. Product categories appeared much farther down the page.</figcaption></figure>
+<figure><button class="screen"><span>02　Low fidelity ↗</span><img src="mabe/stage2.png" alt="Grayscale wireframe with two three-column shopping rows under the hero"></button><figcaption>We moved two shopping rows directly below the banner and explored the hierarchy without photography.</figcaption></figure>
+<figure><button class="screen"><span>03　Redesign ↗</span><img src="mabe/stage3.jpg" alt="Redesigned homepage with Shop All, latest collection and shop by product links"></button><figcaption>We paired a clear Shop All action with labeled choices for baby carriers, toddler slings and accessory bags.</figcaption></figure>
+</div></section>
+<section><div class="k">04 / Outcome</div><h2>What changed after the study?</h2><p>MABĒ implemented recommendations from our usability report. The screens above show our team’s proposed homepage. We did not measure post-launch conversion or task completion.</p><p>In a follow-up study, I’d check whether shoppers could switch colors without backtracking and reach the same options using only a keyboard.</p>
+<a class="jump" href="index.html#work">← Back to selected work</a></section></main>
+<dialog aria-label="Compare full homepage designs"><div id="controls"><button>Original</button><button>Wireframe</button><button>Redesign</button><button id="close">Close ×</button></div><div id="scroll" tabindex="0" aria-label="Scrollable design"><img id="full" alt=""></div></dialog>
+<script>
+const dlg=document.querySelector('dialog'),bar=document.querySelector('#controls'),full=document.querySelector('#full'),panel=document.querySelector('#scroll'),screens=[...document.querySelectorAll('.screen')];
+function show(i){const img=screens[i].querySelector('img');full.src=img.src;full.alt=img.alt;if(!dlg.open)dlg.showModal();screens.forEach((_,j)=>bar.children[j].setAttribute('aria-pressed',String(i===j)));panel.scrollTop=0;dlg.style.setProperty('--bar',bar.offsetHeight+'px')}
+screens.forEach((el,i)=>{el.onclick=bar.children[i].onclick=()=>show(i)});document.querySelector('#close').onclick=()=>dlg.close();new ResizeObserver(()=>dlg.style.setProperty('--bar',bar.offsetHeight+'px')).observe(bar);
+</script></body></html>
