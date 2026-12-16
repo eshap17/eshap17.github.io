@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dreamscape Learn | Esha Perisetla</title>
+<meta name="description" content="A VR usability case study on visual comfort, progress feedback and error recovery in Dreamscape Learn.">
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css">
+<style>
+body{background:#f6f7fa;color:#191c32}main{width:min(1100px,90%);margin:auto}nav{padding-block:24px}
+.heroVR{background:radial-gradient(ellipse at 90% 110%,#50398a,transparent 65%),#11162d;color:white;border-radius:26px;padding:clamp(24px,5vw,64px);margin:12px 0 38px}
+.label{font:700 .76rem/1.5 system-ui;letter-spacing:.13em;text-transform:uppercase;color:#56438f}
+.heroVR .label,#demo .label{color:#a2ede0}h1{font-size:clamp(2.5rem,6.5vw,5.6rem);margin:26px 0 20px;max-width:17ch}
+.heroVR p{color:#e6e6fb;font-size:1.15rem;max-width:60ch}.heroVR a{color:white}
+figure{margin:0}figure img{width:100%;border-radius:18px}figcaption{font-size:.84rem;color:#50556a;margin:10px 0 20px;line-height:1.55}
+section{border-top:1px solid #ced2df;padding:clamp(32px,5vw,60px) 0}h2{margin:12px 0 20px;max-width:23ch}h3{margin:6px 0 12px}p{color:#42465c}
+.split{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(24px,5vw,70px);align-items:center}
+#demo{background:radial-gradient(ellipse at top,#383475,#10182b 76%);border-radius:20px;padding:clamp(22px,4vw,42px);color:white}
+#demo p{color:#e5e5f5;min-height:3.4em}#demo h3{font-size:1.65rem;margin-top:24px}
+progress{display:block;width:100%;height:10px;accent-color:#90f4df;margin:14px 0}
+#demo button{border:0;border-radius:30px;padding:12px 20px;font:650 1rem system-ui;background:#a2ede0;color:#121933;cursor:pointer}
+#demo button:focus-visible{outline:3px solid white}
+.row{display:grid;grid-template-columns:1fr 1.15fr 1.05fr;gap:28px;padding:24px 0;border-top:1px solid #d4d7e2}
+.row p{margin:0}.row small{color:#605589}.row b{display:block;color:#222840;font-size:.88rem;margin-bottom:5px}
+.end{padding:clamp(24px,4vw,48px);background:#e5e2f8;border-radius:20px;margin-bottom:40px}.end a{font-weight:650}
+@media(max-width:760px){.split,.row{grid-template-columns:1fr;gap:14px}.heroVR{margin-bottom:25px}.heroVR p{font-size:1rem}.row h3{margin-bottom:2px}nav{gap:10px}}
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Portfolio"><a class="name" href="index.html">Esha Perisetla.</a><a href="index.html#work">← All projects</a></nav>
+<main id="main">
+<header class="heroVR"><div class="label">Dreamscape Learn / VR usability</div>
+<h1>Was the lesson over?</h1><p>When the experience ended, we stayed seated. Nothing told us we were finished. That pause became one of five usability findings in my evaluation of Dreamscape Learn.</p>
+<a href="#concept">Try the progress cue ↓</a></header>
+<figure><img src="https://news.asu.edu/sites/default/files/styles/block_image_16_9_lge/public/2026-11/20261026%20DreamscapeLearnArtHistory_082.jpg?itok=zYXleAjD" alt="ASU students seated together wearing virtual reality headsets during an art history lesson.">
+<figcaption>Dreamscape Learn’s art history module at ASU, shown for context. Photograph by Samantha Chow / Arizona State University. <a href="https://news.asu.edu/20261120-science-and-technology-asu-students-go-back-time-around-world-dreamscape-learn">ASU News, November 2026</a></figcaption></figure>
+<section class="split"><div><div class="label">My role</div><h2>Testing a lesson from inside the headset</h2></div>
+<div><p>Dreamscape Learn combines immersive storytelling with hands-on activities in virtual reality. I tried the experience as a first-time learner, from headset setup to a simulated helicopter ride and a height-measurement task.</p>
+<p>I documented where the interaction broke down, mapped each observation to Nielsen’s usability heuristics and prioritized recommendations in a report that informed product development.</p></div></section>
+<section id="concept" class="split"><div><div class="label">Interaction concept / System status</div><h2>A clear ending, even in an unfamiliar world.</h2>
+<p>I recommended brief stage prompts and an explicit completion signal. Try advancing through this example to see how a learner could tell what comes next.</p>
+<p><small>I created this illustration for the case study. It represents a proposed interaction, separate from the Dreamscape Learn interface.</small></p></div>
+<div id="demo"><div aria-live="polite" aria-atomic="true"><div class="label" id="stage">Stage 1 of 3</div><progress aria-label="Lesson progress" value="1" max="3"></progress><h3 id="heading">Get ready</h3><p id="prompt">Adjust your controls. Start when you’re ready.</p></div><button id="next">Start activity →</button></div></section>
+<section><div class="label">Evaluation report / Five findings</div><h2>Where learners needed more control</h2>
+<p>I rated three issues high priority, one medium and one low. The priorities reflect my assessment of the experience.</p>
+<article class="row"><div><div class="label">High priority</div><h3>Progress and completion</h3><small>Visibility of system status</small></div><p><b>Observation</b>There was no sense of progress or clear signal that the experience had ended.</p><p><b>Recommendation</b>Mark each stage and end with a visible “Session complete” message or an audio cue.</p></article><article class="row"><div><div class="label">High priority</div><h3>Motion discomfort</h3><small>Visibility of system status</small></div><p><b>Observation</b>Continuous camera shake during the simulated helicopter ride made us dizzy.</p><p><b>Recommendation</b>Preview the motion before the ride, offer a steadier view and let learners skip or exit.</p></article><article class="row"><div><div class="label">High priority</div><h3>Headset fit and focus</h3><small>User control and freedom</small></div><p><b>Observation</b>Glasses could make the headset uncomfortable. The image sometimes blurred even after adjustment.</p><p><b>Recommendation</b>Explain fit options before arrival and explore interchangeable prescription inserts with the headset manufacturer.</p></article><article class="row"><div><div class="label">Medium priority</div><h3>Recovering from mistakes</h3><small>Help and documentation</small></div><p><b>Observation</b>During the height task, pressing the wrong button gave us no clue how to continue.</p><p><b>Recommendation</b>Highlight the correct control and explain the next step at the moment of error.</p></article><article class="row"><div><div class="label">Low priority</div><h3>Timed confirmation</h3><small>User control and freedom</small></div><p><b>Observation</b>The Enter prompt expired before we could reposition our hands, forcing us to replay the instructions.</p><p><b>Recommendation</b>Leave the prompt available until the learner chooses to continue.</p></article>
+</section>
+<section class="split"><figure><img loading="lazy" src="https://news.asu.edu/sites/default/files/styles/full_body_width/public/2026-11/20261026%20DreamscapeLearnArtHistory_136_0.jpg?itok=tHm60R2n" alt="Students reaching forward with their hands while wearing VR headsets."><figcaption>Hand interaction in ASU’s art history module, shown for context. Photograph by Samantha Chow / Arizona State University. <a href="https://news.asu.edu/20261120-science-and-technology-asu-students-go-back-time-around-world-dreamscape-learn">ASU News, November 2026</a></figcaption></figure>
+<div><div class="label">Design reflection</div><h2>A few seconds can change the task.</h2><p>We understood the instructions. We just needed time to move our hands. Replaying the tutorial solved the wrong problem. Letting learners decide when to continue would give them time to act on what they already understood.</p></div></section>
+<div class="end"><div class="label">Next study</div><h2>How I’d test the changes</h2><p>I’d compare the original flow with the proposed cues. I’d track whether learners recognize the end without prompting, recover from an incorrect input and finish setup without replaying instructions. I’d also ask how comfortable the motion felt. I haven’t tested these changes yet.</p><a href="index.html#work">← Back to selected work</a></div>
+</main>
+<script>
+const cue=[['Get ready','Adjust your controls. Start when you’re ready.','Start activity →'],['Measure the height','Follow the highlighted control to take your measurement.','Finish activity →'],['Session complete','You’ve finished the lesson. No further input is needed.','Replay example']];
+let step=0;
+document.querySelector('#next').onclick=function(){
+step=(step+1)%cue.length;
+document.querySelector('#stage').textContent='Stage '+(step+1)+' of 3';
+document.querySelector('progress').value=step+1;
+document.querySelector('#heading').textContent=cue[step][0];
+document.querySelector('#prompt').textContent=cue[step][1];
+this.textContent=cue[step][2]
+}
+</script></body></html>
